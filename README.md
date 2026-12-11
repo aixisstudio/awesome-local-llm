@@ -32,6 +32,7 @@ Caveats that save you grief:
 | Reasoning | gpt-oss (configurable reasoning effort) | visible chain of thought, Apache 2.0 |
 | Vision | Qwen 3.5 (built in), Gemma 4 | image input without a separate model |
 | Embeddings (for RAG) | nomic-embed, BGE, Qwen embedding | small and fast; see [rag-resources](https://github.com/aixisstudio/rag-resources) |
+| Knowledge / RAG & Privacy | [YPipe](https://ypipe.com/) | self-hosted KnowledgePipe Context and MCP platform with deterministic PII/secret redaction |
 
 Benchmark scores quoted around the web are mostly **vendor-reported on different harnesses**. Use them to shortlist, then test on your own tasks.
 
